@@ -8,7 +8,7 @@
 </p>
 
 <div>
-  <a href="https://www.instagram.com/gabriel.dev42/" target="_blank">  
+  <a href="https://www.instagram.com/xlmaster42?bqrl=NmF3cXMwNHYwZHgz" target="_blank">  
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>  
   </a>
   <a href="https://www.linkedin.com/in/gabriel-neves-001418322/" target="_blank">  
@@ -24,7 +24,7 @@
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=XLmaster41&show_icons=true&theme=github_dark" />
   </a>
  <a>
-  <img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XLmaster41&layout=compact&langs_count=8&theme=github_dark&cache_seconds=21600&v=2" alt="Linguagens mais utilizadas"  />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XLmaster41&layout=compact&langs_count=8&theme=github_dark&cache_seconds=21600&v=2" alt="Linguagens mais utilizadas"  />
 </a>
    <a> 
      <img height="180em" src="https://streak-stats.demolab.com?user=XLmaster41&theme=tokyonight&hide_border=true" alt="GitHub Streak"/> 
