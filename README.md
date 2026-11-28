@@ -21,13 +21,13 @@
 
 <div>
   <a href="https://github.com/XLmaster41">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=XLmaster41&show_icons=true&theme=github_dark" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=XLmaster41&show_icons=true&theme=github_dark&cache_seconds=21600&v=2" />
   </a>
  <a>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XLmaster41&layout=compact&langs_count=8&theme=github_dark&cache_seconds=21600&v=2" alt="Linguagens mais utilizadas"  />
 </a>
    <a> 
-     <img height="180em" src="https://streak-stats.demolab.com?user=XLmaster41&theme=tokyonight&hide_border=true" alt="GitHub Streak"/> 
+     <img height="180em" src="https://streak-stats.demolab.com?user=XLmaster41&theme=tokyonight&hide_border=true&cache_seconds=21600&v=2" alt="GitHub Streak"/> 
    </a>
 </div>
 
